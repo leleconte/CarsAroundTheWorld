@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Old Roof | Lounge & Exclusive Club</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-color: #050505;
+            --accent-color: #d4af37;
+            --text-color: #e0e0e0;
+            --card-bg: #111111;
+            --input-bg: #1a1a1a;
+            --gold-gradient: linear-gradient(45deg, #af8f2c, #d4af37, #f1d592);
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            margin: 0;
+            scroll-behavior: smooth;
+        }
+
+        /* --- Header --- */
+        header {
+            height: 80vh;
+            background: linear-gradient(rgba(0,0,0,0.8), rgba(0,0,0,0.8)), url('https://images.unsplash.com/photo-1574096079513-d8259312b785?q=80&w=1500');
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            border-bottom: 1px solid var(--accent-color);
+        }
+
+        h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 5rem;
+            margin: 0;
+            background: var(--gold-gradient);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            letter-spacing: 8px;
+            text-transform: uppercase;
+        }
+
+        .subtitle {
+            font-size: 1rem;
+            letter-spacing: 5px;
+            text-transform: uppercase;
+            margin-top: 15px;
+            color: #888;
+        }
+
+        /* --- Listino Section --- */
+        .section-title {
+            text-align: center;
+            font-family: 'Playfair Display', serif;
+            font-size: 2.5rem;
+            color: var(--accent-color);
+            margin-bottom: 50px;
+        }
+
+        .menu-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            margin-bottom: 60px;
+        }
+
+        .menu-category {
+            background: var(--card-bg);
+            padding: 25px;
+            border-radius: 10px;
+            border-left: 3px solid var(--accent-color);
+        }
+
+        .menu-category h3 {
+            margin-top: 0;
+            color: var(--accent-color);
+            border-bottom: 1px solid #333;
+            padding-bottom: 10px;
+            text-transform: uppercase;
+            font-size: 1rem;
+        }
+
+        .menu-category ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .menu-category li {
+            padding: 8px 0;
+            border-bottom: 1px solid #222;
+            font-size: 0.9rem;
+            display: flex;
+            justify-content: space-between;
+        }
+
+        /* --- Booking Section --- */
+        .booking-card {
+            background: var(--card-bg);
+            padding: 50px;
+            border-radius: 20px;
+            border: 1px solid #222;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.8);
+        }
+
+        .form-group { margin-bottom: 25px; }
+
+        label {
+            display: block;
+            margin-bottom: 10px;
+            font-weight: 600;
+            color: var(--accent-color);
+            font-size: 0.85rem;
+            text-transform: uppercase;
+        }
+
+        input, textarea, select {
+            width: 100%;
+            padding: 15px;
+            background: var(--input-bg);
+            border: 1px solid #333;
+            color: white;
+            border-radius: 8px;
+            transition: 0.3s;
+        }
+
+        input:focus { border-color: var(--accent-color); outline: none; background: #222; }
+
+        /* Checkbox Style */
+        .checkbox-container {
+            display: flex;
+            align-items: center;
+            background: #1a1505;
+            padding: 20px;
+            border: 1px dashed var(--accent-color);
+            border-radius: 8px;
+            cursor: pointer;
+            margin: 30px 0;
+        }
+
+        .checkbox-container input {
+            width: auto;
+            margin-right: 15px;
+            transform: scale(1.5);
+            cursor: pointer;
+        }
+
+        .checkbox-label {
+            font-size: 0.95rem;
+            color: #f1d592;
+        }
+
+        .btn-submit {
+            background: var(--gold-gradient);
+            color: black;
+            padding: 20px;
+            border: none;
+            border-radius: 8px;
+            font-weight: 800;
+            cursor: pointer;
+            width: 100%;
+            font-size: 1.2rem;
+            transition: 0.4s;
+            text-transform: uppercase;
+        }
+
+        .btn-submit:hover {
+            filter: brightness(1.2);
+            transform: scale(1.01);
+        }
+
+        footer { text-align: center; padding: 60px; color: #444; font-size: 0.8rem; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>THE OLD ROOF</h1>
+        <div class="subtitle">Elegance • Discretion • Excellence</div>
+    </header>
+
+    <section id="listino">
+        <h2 class="section-title">Exclusive Selection</h2>
+        <div class="menu-grid">
+            <div class="menu-category">
+                <h3>Spirits & Shots</h3>
+                <ul>
+                    <li>Macbeth Whiskey Shot <span>TBA</span></li>
+                    <li>Tequila Shot <span>TBA</span></li>
+                    <li>Vodka Shot <span>TBA</span></li>
+                    <li>Richards Whiskey <span>TBA</span></li>
+                    <li>Cherenkov Vodka <span>TBA</span></li>
+                </ul>
+            </div>
+            <div class="menu-category">
+                <h3>Champagne & Beer</h3>
+                <ul>
+                    <li>Blêuter'd Diamond <span>TBA</span></li>
+                    <li>Blêuter'd Gold <span>TBA</span></li>
+                    <li>Pißwasser <span>TBA</span></li>
+                    <li>Logger Beer <span>TBA</span></li>
+                    <li>Benedict Light <span>TBA</span></li>
+                </ul>
+            </div>
+            <div class="menu-category">
+                <h3>Snacks & Soft</h3>
+                <ul>
+                    <li>Meteorite Bar <span>TBA</span></li>
+                    <li>P's & Q's <span>TBA</span></li>
+                    <li>EgoChaser <span>TBA</span></li>
+                    <li>eCola <span>TBA</span></li>
+                    <li>Sprunk <span>TBA</span></li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section id="booking">
+        <div class="booking-card">
+            <h2 style="text-align: center; color: var(--accent-color); font-family: 'Playfair Display'; font-size: 2rem;">Private Booking</h2>
+            <p style="text-align: center; color: #666; margin-bottom: 40px;">Il canone minimo d'ingresso per eventi riservati è di $5.000</p>
+            
+            <form id="eventForm">
+                <div class="form-group">
+                    <label>Responsabile Evento</label>
+                    <input type="text" id="name" placeholder="Inserire nome completo" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Data Preferenziale</label>
+                    <input type="date" id="date" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Personalizzazione Beverage & Food (dal listino)</label>
+                    <textarea id="drinks" rows="4" placeholder="Indica quali prodotti del nostro listino desideri trovare al tavolo..." required></textarea>
+                </div>
+
+                <div class="checkbox-container" onclick="toggleExtra()">
+                    <input type="checkbox" id="extraService">
+                    <span class="checkbox-label">
+                        <strong>Private Performance ($2.000)</strong><br>
+                        <small>Aggiungi uno spettacolo privato con le nostre migliori ballerine.</small>
+                    </span>
+                </div>
+
+                <div class="form-group">
+                    <label>Budget Totale Stimato ($)</label>
+                    <input type="number" id="budget" min="5000" value="5000" readonly>
+                    <p style="font-size: 0.7rem; color: #555; margin-top: 5px;">*Il budget viene calcolato automaticamente in base ai servizi selezionati.</p>
+                </div>
+
+                <button type="submit" class="btn-submit">Invia Richiesta Riservata</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        THE OLD ROOF &copy; 2026 • Design & Ordine <br>
+        Tutte le prenotazioni sono soggette ad approvazione della direzione.
+    </footer>
+
+    <script>
+        const webhookURL = 'https://discord.com/api/webhooks/1461649467936608446/6BHjxeCde4CI0yg5up2J1Jv24-K4dh35U2FsJQQTuV3llqUqMS8x7XLlve4RtzTHWPDe';
+        const budgetInput = document.getElementById('budget');
+        const extraCheck = document.getElementById('extraService');
+
+        // Funzione per aggiornare il budget in tempo reale
+        function toggleExtra() {
+            let baseBudget = 5000;
+            if (extraCheck.checked) {
+                budgetInput.value = baseBudget + 2000;
+            } else {
+                budgetInput.value = baseBudget;
+            }
+        }
+
+        document.getElementById('eventForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+
+            const isExtra = extraCheck.checked ? "SÌ (+ $2.000)" : "NO";
+            
+            const data = {
+                username: "The Old Roof - Management",
+                embeds: [{
+                    title: "💎 NUOVA RICHIESTA EVENTO PRIVATO",
+                    color: 13936183,
+                    fields: [
+                        { name: "👤 Cliente", value: document.getElementById('name').value, inline: true },
+                        { name: "📅 Data", value: document.getElementById('date').value, inline: true },
+                        { name: "💰 Budget Totale", value: `$${budgetInput.value}`, inline: true },
+                        { name: "💃 Spettacolo Privato", value: isExtra, inline: true },
+                        { name: "🍸 Ordine Listino", value: document.getElementById('drinks').value },
+                    ],
+                    footer: { text: "The Old Roof | Confidential" },
+                    timestamp: new Date()
+                }]
+            };
+
+            fetch(webhookURL, {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify(data)
+            }).then(() => {
+                alert('Richiesta inviata. La direzione analizzerà la tua pratica in totale discrezione.');
+                document.getElementById('eventForm').reset();
+                toggleExtra();
+            }).catch(err => {
+                alert('Errore di connessione.');
+            });
+        });
+    </script>
+</body>
+</html>
